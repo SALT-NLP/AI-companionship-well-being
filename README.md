@@ -39,10 +39,12 @@ Source code for the custom Google Chrome extension developed for this study. The
 Please cite our paper if you use this code or part of it in your work:
 
 ```bibtex
-@article{zhang2025rise,
-  title={The rise of AI companions: how human-chatbot relationships influence well-being},
-  author={Zhang, Yutong and Zhao, Dora and Hancock, Jeffrey T and Kraut, Robert and Yang, Diyi},
-  journal={arXiv preprint arXiv:2506.12605},
-  year={2025}
+@article{zhang2026interaction,
+  title={Interaction with AI companions and psychological well-being},
+  author={Zhang, Yutong and Zhao, Dora and Hancock, Jeffrey T. and Kraut, Robert and Yang, Diyi},
+  journal={Nature Human Behaviour},
+  year={2026},
+  doi={10.1038/s41562-026-02516-2},
+  url={https://doi.org/10.1038/s41562-026-02516-2}
 }
 ```
